@@ -16,9 +16,15 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#000000">
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600&family=Lora:ital,wght@1,400&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/poppins-300.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Poppins';font-style:normal;font-weight:200;font-display:swap;src:url(/assets/fonts/poppins-200.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:300;font-display:swap;src:url(/assets/fonts/poppins-300.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/poppins-400.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/poppins-500.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/poppins-600.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Lora';font-style:italic;font-weight:400;font-display:swap;src:url(/assets/fonts/lora-400-italic.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Blog", "name": "Blog da Makav", "url": "https://bymakav.com.br/blog/", "inLanguage": "pt-BR", "publisher": {"@id": "https://bymakav.com.br/#makav"}, "blogPost": [{"@type": "BlogPosting", "headline": "Como planejar um vídeo institucional que as pessoas assistem até o fim", "url": "https://bymakav.com.br/blog/como-planejar-video-institucional", "datePublished": "2026-11-25"}, {"@type": "BlogPosting", "headline": "Checklist de cobertura de eventos: foto e vídeo sem perder nenhum momento", "url": "https://bymakav.com.br/blog/checklist-cobertura-de-eventos", "datePublished": "2026-11-25"}, {"@type": "BlogPosting", "headline": "Identidade visual: o que é, o que entra num manual de marca e quando renovar", "url": "https://bymakav.com.br/blog/identidade-visual-o-que-e", "datePublished": "2026-11-25"}, {"@type": "BlogPosting", "headline": "Podcast para empresas: como começar com formato, equipamento e distribuição", "url": "https://bymakav.com.br/blog/podcast-para-empresas", "datePublished": "2026-11-25"}, {"@type": "BlogPosting", "headline": "Reels para empresas: 8 dicas para prender a atenção nos primeiros segundos", "url": "https://bymakav.com.br/blog/reels-para-empresas", "datePublished": "2026-11-25"}, {"@type": "BlogPosting", "headline": "Transmissão ao vivo de eventos e cursos: o que planejar antes de entrar no ar", "url": "https://bymakav.com.br/blog/transmissao-ao-vivo-de-eventos", "datePublished": "2026-11-25"}]}</script>
 <style>
 *{box-sizing:border-box;min-width:0}
@@ -54,7 +60,7 @@ footer a{text-decoration:none}
 .card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
 .card:hover .ph img{transform:scale(1.03)}
 .card .tag{display:inline-block;margin-top:14px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#6B6B6B}
-.card h3{margin:6px 0 6px;font-weight:600;font-size:19px;line-height:1.3}
+.card h2,.card h3{margin:6px 0 6px;font-weight:600;font-size:19px;line-height:1.3}
 .card p{margin:0;font-size:15px;color:#555}
 @media (max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:600px){.grid{grid-template-columns:1fr}}
@@ -66,18 +72,20 @@ footer a{text-decoration:none}
 .nav nav .btn{min-height:40px;padding:8px 16px;font-size:13px}
 .intro{padding:40px 20px 64px}
 }
+.skip{position:absolute;left:-9999px;top:12px;z-index:100;background:#F2F2F0;color:#000;padding:12px 20px;border-radius:999px;text-decoration:none;font-weight:400}.skip:focus{left:16px}
 </style>
 </head>
 <body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <header class="top">
 <img class="k" src="/assets/k-outline-white.svg" alt="" aria-hidden="true">
 <div class="nav">
 <a class="logo" href="/" aria-label="Página inicial da Makav"><img src="/assets/logo-white.svg" alt="makav."></a>
 <nav>
 <a href="/">Site</a>
-<a href="/portifolio">Portfólio</a>
+<a href="/portifolio/">Portfólio</a>
 <a href="/blog/">Blog</a>
-<a class="btn light" href="https://wa.me/5543996948096">Falar no WhatsApp</a>
+<a class="btn light" href="https://wa.me/5543996948096?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Makav%20e%20quero%20um%20or%C3%A7amento.">Falar no WhatsApp</a>
 </nav>
 </div>
 <div class="intro">
@@ -86,17 +94,18 @@ footer a{text-decoration:none}
 <p class="lead">Dicas práticas de vídeo, identidade visual, eventos e redes sociais para empresas de Londrina e de todo o Paraná.</p>
 </div>
 </header>
-<main class="wrap" style="padding-top:80px;padding-bottom:110px">
+<main id="conteudo" class="wrap" style="padding-top:80px;padding-bottom:110px">
 <div class="grid">
-<a class="card" href="/blog/como-planejar-video-institucional"><div class="ph"><img src="/assets/ig-residencial.webp" alt="" loading="lazy" width="405" height="540"></div><span class="tag">Vídeo institucional</span><h3>Como planejar um vídeo institucional que as pessoas assistem até o fim</h3><p>Passo a passo para planejar o vídeo institucional da sua empresa: objetivo, roteiro, duração, locações, entrevistas e onde publicar.</p></a><a class="card" href="/blog/checklist-cobertura-de-eventos"><div class="ph"><img src="/assets/ig-expolondrina.webp" alt="" loading="lazy" width="405" height="540"></div><span class="tag">Cobertura de eventos</span><h3>Checklist de cobertura de eventos: foto e vídeo sem perder nenhum momento</h3><p>O que combinar com a equipe de foto e vídeo antes de um evento corporativo, congresso ou feira: cronograma, momentos-chave, entregas e prazos.</p></a><a class="card" href="/blog/identidade-visual-o-que-e"><div class="ph"><img src="/assets/id-cbq.webp" alt="" loading="lazy" width="405" height="540"></div><span class="tag">Identidade visual</span><h3>Identidade visual: o que é, o que entra num manual de marca e quando renovar</h3><p>Entenda o que é identidade visual, o que um manual de marca deve conter e os sinais de que chegou a hora de renovar a marca da sua empresa.</p></a><a class="card" href="/blog/podcast-para-empresas"><div class="ph"><img src="/assets/ep002.webp" alt="" loading="lazy" width="405" height="540"></div><span class="tag">Podcast</span><h3>Podcast para empresas: como começar com formato, equipamento e distribuição</h3><p>Guia para empresas que querem ter um podcast: escolha do formato, equipamento de áudio e vídeo, frequência, cortes e distribuição.</p></a><a class="card" href="/blog/reels-para-empresas"><div class="ph"><img src="/assets/ig-toyopar.webp" alt="" loading="lazy" width="405" height="540"></div><span class="tag">Reels</span><h3>Reels para empresas: 8 dicas para prender a atenção nos primeiros segundos</h3><p>Dicas práticas de roteiro, gravação e edição para empresas criarem Reels e vídeos curtos que prendem a atenção e geram clientes.</p></a><a class="card" href="/blog/transmissao-ao-vivo-de-eventos"><div class="ph"><img src="/assets/ig-ibipora.webp" alt="" loading="lazy" width="405" height="540"></div><span class="tag">Transmissão ao vivo</span><h3>Transmissão ao vivo de eventos e cursos: o que planejar antes de entrar no ar</h3><p>O que planejar para transmitir ao vivo convenções, palestras e cursos: internet, áudio, câmeras, plataforma, link aberto ou restrito e testes.</p></a>
+<a class="card" href="/blog/como-planejar-video-institucional"><div class="ph"><img src="/assets/ig-residencial.webp" alt="" loading="lazy" width="405" height="540"></div><span class="tag">Vídeo institucional</span><h2>Como planejar um vídeo institucional que as pessoas assistem até o fim</h2><p>Passo a passo para planejar o vídeo institucional da sua empresa: objetivo, roteiro, duração, locações, entrevistas e onde publicar.</p></a><a class="card" href="/blog/checklist-cobertura-de-eventos"><div class="ph"><img src="/assets/ig-expolondrina.webp" alt="" loading="lazy" width="405" height="540"></div><span class="tag">Cobertura de eventos</span><h2>Checklist de cobertura de eventos: foto e vídeo sem perder nenhum momento</h2><p>O que combinar com a equipe de foto e vídeo antes de um evento corporativo, congresso ou feira: cronograma, momentos-chave, entregas e prazos.</p></a><a class="card" href="/blog/identidade-visual-o-que-e"><div class="ph"><img src="/assets/id-cbq.webp" alt="" loading="lazy" width="405" height="540"></div><span class="tag">Identidade visual</span><h2>Identidade visual: o que é, o que entra num manual de marca e quando renovar</h2><p>Entenda o que é identidade visual, o que um manual de marca deve conter e os sinais de que chegou a hora de renovar a marca da sua empresa.</p></a><a class="card" href="/blog/podcast-para-empresas"><div class="ph"><img src="/assets/ep002.webp" alt="" loading="lazy" width="405" height="540"></div><span class="tag">Podcast</span><h2>Podcast para empresas: como começar com formato, equipamento e distribuição</h2><p>Guia para empresas que querem ter um podcast: escolha do formato, equipamento de áudio e vídeo, frequência, cortes e distribuição.</p></a><a class="card" href="/blog/reels-para-empresas"><div class="ph"><img src="/assets/ig-toyopar.webp" alt="" loading="lazy" width="405" height="540"></div><span class="tag">Reels</span><h2>Reels para empresas: 8 dicas para prender a atenção nos primeiros segundos</h2><p>Dicas práticas de roteiro, gravação e edição para empresas criarem Reels e vídeos curtos que prendem a atenção e geram clientes.</p></a><a class="card" href="/blog/transmissao-ao-vivo-de-eventos"><div class="ph"><img src="/assets/ig-ibipora.webp" alt="" loading="lazy" width="405" height="540"></div><span class="tag">Transmissão ao vivo</span><h2>Transmissão ao vivo de eventos e cursos: o que planejar antes de entrar no ar</h2><p>O que planejar para transmitir ao vivo convenções, palestras e cursos: internet, áudio, câmeras, plataforma, link aberto ou restrito e testes.</p></a>
 </div>
 </main>
 <footer>
 <div class="wrap">
 <a href="/">bymakav.com.br</a>
-<span>Makav · Av. Ayrton Senna da Silva, 760 - B - 11 - Palhano 1 · Londrina – PR · <a href="https://wa.me/5543996948096" style="white-space:nowrap">(43) 99694-8096</a> · <a href="mailto:makav@bymakav.com.br">makav@bymakav.com.br</a></span>
-<span>© 2026 Makav</span>
+<span>Makav · Av. Ayrton Senna da Silva, 760 - B - 11 - Palhano 1 · Londrina – PR · <a href="https://wa.me/5543996948096?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Makav%20e%20quero%20um%20or%C3%A7amento." style="white-space:nowrap">(43) 99694-8096</a> · <a href="mailto:makav@bymakav.com.br">makav@bymakav.com.br</a></span>
+<span>© 2026 MAKAV LTDA · CNPJ 63.666.917/0001-40 · <a href="/privacidade">Política de privacidade</a></span>
 </div>
 </footer>
+<script src="/assets/site.js" defer></script>
 </body>
 </html>
