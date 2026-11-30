@@ -3,7 +3,7 @@
  * Enquanto GA_ID estiver vazio, nada é carregado, nenhum cookie é gravado e o aviso não aparece.
  */
 (function () {
-  var GA_ID = '';
+  var GA_ID = 'G-0GWEZR1ETG';
   var KEY = 'makav-consent';
 
   function store(v) { try { if (v === null) localStorage.removeItem(KEY); else localStorage.setItem(KEY, v); } catch (e) {} }
